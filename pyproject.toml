@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "complete working backup2"
+version = "0.1.0"
+description = ""
+authors = ["MarkAnthony Golez <golezmanthony@gmail.com>"]
+license = "MIT"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pandas = "^2.1.4"
+forex-python = "^1.8"
+xlrd = "^2.0.1"
+matplotlib = "^3.8.2"
+scikit-learn = "^1.3.2"
+sorted-months-weekdays = "^0.2"
+cryptocompare = "^0.7.6"
+openpyxl = "^3.1.2"
+requests = "^2.31.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
